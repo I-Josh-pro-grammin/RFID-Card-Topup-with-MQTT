@@ -2,6 +2,9 @@
 # Assignment compliant: only MQTT, unique team_id namespace, no HTTP/WebSocket
 # Author: M (your team)
 
+import utils.http_session
+import utils.transport
+import utils.session
 import network
 import time
 import json
